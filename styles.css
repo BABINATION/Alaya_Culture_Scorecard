@@ -1,0 +1,215 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #e9f5ff;
+    background-image: radial-gradient(at 0% 0%, hsla(196,100%,90%,0.3) 0px, transparent 50%), 
+                      radial-gradient(at 99% 10%, hsla(334,100%,92%,0.3) 0px, transparent 50%), 
+                      radial-gradient(at 95% 95%, hsla(134,79%,90%,0.3) 0px, transparent 50%);
+    overflow-x: hidden; /* Prevents horizontal scroll */
+}
+
+/* --- Blur effect for when modal is open --- */
+body.modal-open .main-container {
+    filter: blur(8px);
+    transition: filter 0.3s ease-in-out;
+}
+
+/* --- Enhanced Glassmorphism & 3D Effect --- */
+.glass-effect {
+    background: rgba(255, 255, 255, 0.55);
+    -webkit-backdrop-filter: blur(20px);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 12px 32px 0 rgba(31, 38, 135, 0.12);
+    border-radius: 24px;
+}
+
+.value-card {
+    background: rgba(255, 255, 255, 0.45);
+    -webkit-backdrop-filter: blur(15px);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    box-shadow: 0 6px 20px 0 rgba(31, 38, 135, 0.1);
+    border-radius: 20px;
+}
+
+/* --- New Tab Styles --- */
+.tabs-container {
+    display: flex;
+}
+
+.tab-button {
+    padding: 10px 24px;
+    cursor: pointer;
+    border: 1px solid transparent;
+    border-bottom: none;
+    border-radius: 12px 12px 0 0;
+    background-color: rgba(255, 255, 255, 0.2);
+    position: relative;
+    top: 1px;
+    color: #4b5563;
+    font-weight: 500;
+    transition: all 0.2s ease-in-out;
+    margin-right: 4px;
+}
+
+.tab-button:hover:not(.active) {
+    background-color: rgba(255, 255, 255, 0.5);
+}
+
+.tab-button.active {
+    background: rgba(255, 255, 255, 0.55);
+    -webkit-backdrop-filter: blur(20px);
+    backdrop-filter: blur(20px);
+    color: #4338ca;
+    font-weight: 600;
+    border-color: rgba(255, 255, 255, 0.3);
+    box-shadow: 0 -4px 10px 0 rgba(31, 38, 135, 0.05);
+}
+
+.tab-content { 
+    display: none; 
+    min-height: 70vh; 
+}
+
+.tab-content.active { 
+    display: block; 
+}
+
+/* Custom scrollbar */
+.custom-scrollbar::-webkit-scrollbar { 
+    width: 6px; 
+}
+
+.custom-scrollbar::-webkit-scrollbar-track { 
+    background: rgba(255, 255, 255, 0.1); 
+    border-radius: 10px; 
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb { 
+    background: rgba(0, 0, 0, 0.2); 
+    border-radius: 10px; 
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover { 
+    background: rgba(0, 0, 0, 0.3); 
+}
+
+details > summary { 
+    list-style: none; 
+}
+
+details > summary::-webkit-details-marker { 
+    display: none; 
+}
+
+details[open] summary .arrow-down { 
+    transform: rotate(180deg); 
+}
+
+/* --- Modal Styles --- */
+.modal-container { 
+    transition: opacity 0.3s ease; 
+}
+
+.modal-content { 
+    transition: transform 0.3s ease, opacity 0.3s ease; 
+}
+
+.modal-hidden .modal-content { 
+    transform: scale(0.95); 
+    opacity: 0; 
+}
+
+.modal-body { 
+    max-height: 70vh; 
+    overflow-y: auto; 
+}
+
+/* --- Impact Tag Button Styles --- */
+.impact-btn { 
+    width: 24px; 
+    height: 24px; 
+    border-radius: 9999px; 
+    font-weight: bold; 
+    color: #9ca3af; 
+    background-color: #f3f4f6; 
+    border: 1px solid #d1d5db; 
+    transition: all 0.2s ease; 
+}
+
+.impact-btn:hover { 
+    transform: scale(1.1); 
+}
+
+.impact-btn.plus-selected { 
+    background-color: #10b981; 
+    color: white; 
+    border-color: #059669; 
+}
+
+.impact-btn.minus-selected { 
+    background-color: #ef4444; 
+    color: white; 
+    border-color: #dc2626; 
+}
+
+.tag-container.plus-selected { 
+    background-color: rgba(16, 185, 129, 0.1); 
+}
+
+.tag-container.minus-selected { 
+    background-color: rgba(239, 68, 68, 0.1); 
+}
+
+.form-input {
+    background: rgba(255, 255, 255, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 0.5rem;
+    padding: 0.75rem;
+}
+
+.form-input:focus {
+    ring: 2px;
+    ring-color: #4f46e5;
+    border-color: #4f46e5;
+}
+
+/* --- New Beautified Impact Tag Styles --- */
+.impact-tag {
+    display: inline-block;
+    font-size: 0.75rem; /* 12px */
+    font-weight: 500;
+    margin: 0.25rem;
+    padding: 0.25rem 0.75rem; /* py-1 px-3 */
+    border-radius: 9999px; /* rounded-full */
+    border-width: 2px;
+    border-style: solid;
+    border-color: transparent;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    transition: all 0.2s ease;
+}
+
+.tag-passion {
+    color: #800033;
+    background: linear-gradient(135deg, rgba(255, 0, 101, 0.3), rgba(255, 0, 101, 0.1));
+}
+
+.tag-care {
+    color: #005a80;
+    background: linear-gradient(135deg, rgba(0, 176, 255, 0.3), rgba(0, 176, 255, 0.1));
+}
+
+.tag-oneness {
+    color: #1a6d2b;
+    background: linear-gradient(135deg, rgba(66, 219, 102, 0.4), rgba(66, 219, 102, 0.2));
+}
+
+.border-positive {
+    border-color: #10B981;
+}
+
+.border-negative {
+    border-color: #EF4444;
+}
